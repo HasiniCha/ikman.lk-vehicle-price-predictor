@@ -1,0 +1,126 @@
+2026-02-22 02:15:42,258 [INFO] ============================================================
+2026-02-22 02:15:42,258 [INFO]   ikman.lk Vehicle Scraper v3
+2026-02-22 02:15:42,258 [INFO]   Target: 2000 records from 8 categories
+2026-02-22 02:15:42,259 [INFO] ============================================================
+2026-02-22 02:15:43,377 [INFO] [vans / Van] p1 → 28 new | total: 0
+2026-02-22 02:16:40,471 [INFO] [lorries-trucks / Lorry/Truck] p1 → 27 new | total: 28
+2026-02-22 02:17:35,469 [INFO] [three-wheelers / Three-Wheeler] p1 → 28 new | total: 55
+2026-02-22 02:18:30,128 [INFO] [vans / Van] p2 → 26 new | total: 83
+2026-02-22 02:19:01,676 [INFO]   ✓ 100 records
+2026-02-22 02:19:23,043 [INFO] [lorries-trucks / Lorry/Truck] p2 → 27 new | total: 109
+2026-02-22 02:20:22,235 [INFO] [three-wheelers / Three-Wheeler] p2 → 24 new | total: 136
+2026-02-22 02:21:16,048 [INFO] [vans / Van] p3 → 27 new | total: 160
+2026-02-22 02:22:13,584 [INFO] [lorries-trucks / Lorry/Truck] p3 → 24 new | total: 187
+2026-02-22 02:22:37,100 [INFO]   ✓ 200 records
+2026-02-22 02:22:59,588 [INFO] [three-wheelers / Three-Wheeler] p3 → 25 new | total: 211
+2026-02-22 02:23:48,076 [INFO] [vans / Van] p4 → 24 new | total: 236
+2026-02-22 02:24:38,399 [INFO] [lorries-trucks / Lorry/Truck] p4 → 26 new | total: 260
+2026-02-22 02:25:35,445 [INFO] [three-wheelers / Three-Wheeler] p4 → 26 new | total: 286
+2026-02-22 02:26:00,212 [INFO]   ✓ 300 records
+2026-02-22 02:26:26,849 [INFO] [vans / Van] p5 → 26 new | total: 312
+2026-02-22 02:27:19,254 [INFO] [lorries-trucks / Lorry/Truck] p5 → 25 new | total: 338
+2026-02-22 02:28:06,774 [INFO] [three-wheelers / Three-Wheeler] p5 → 24 new | total: 360
+2026-02-22 02:28:51,086 [INFO] [vans / Van] p6 → 25 new | total: 384
+2026-02-22 02:29:23,985 [INFO]   ✓ 400 records
+2026-02-22 02:29:45,605 [INFO] [lorries-trucks / Lorry/Truck] p6 → 26 new | total: 409
+2026-02-22 02:30:40,208 [INFO] [three-wheelers / Three-Wheeler] p6 → 25 new | total: 435
+2026-02-22 02:31:28,132 [INFO] [vans / Van] p7 → 26 new | total: 460
+2026-02-22 02:32:20,847 [INFO] [lorries-trucks / Lorry/Truck] p7 → 25 new | total: 486
+2026-02-22 02:32:55,546 [INFO]   ✓ 500 records
+2026-02-22 02:33:15,136 [INFO] [three-wheelers / Three-Wheeler] p7 → 25 new | total: 510
+2026-02-22 02:34:05,578 [INFO] [vans / Van] p8 → 23 new | total: 535
+2026-02-22 02:34:53,028 [INFO] [lorries-trucks / Lorry/Truck] p8 → 24 new | total: 558
+2026-02-22 02:35:40,885 [INFO] [three-wheelers / Three-Wheeler] p8 → 25 new | total: 582
+2026-02-22 02:36:15,605 [INFO]   ✓ 600 records
+2026-02-22 02:36:30,620 [INFO] [vans / Van] p9 → 25 new | total: 607
+2026-02-22 02:37:19,946 [INFO] [lorries-trucks / Lorry/Truck] p9 → 25 new | total: 632
+2026-02-22 02:38:15,795 [INFO] [three-wheelers / Three-Wheeler] p9 → 25 new | total: 656
+2026-02-22 02:39:09,582 [INFO] [vans / Van] p10 → 25 new | total: 681
+2026-02-22 02:39:47,457 [INFO]   ✓ 700 records
+2026-02-22 02:40:01,576 [INFO] [lorries-trucks / Lorry/Truck] p10 → 25 new | total: 706
+2026-02-22 02:40:59,321 [INFO] [three-wheelers / Three-Wheeler] p10 → 25 new | total: 731
+2026-02-22 02:41:47,404 [INFO] [vans / Van] p11 → 24 new | total: 756
+2026-02-22 02:42:34,719 [INFO] [lorries-trucks / Lorry/Truck] p11 → 24 new | total: 780
+2026-02-22 02:43:13,410 [INFO]   ✓ 800 records
+2026-02-22 02:43:23,048 [INFO] [three-wheelers / Three-Wheeler] p11 → 25 new | total: 804
+2026-02-22 02:44:08,595 [INFO] [vans / Van] p12 → 24 new | total: 829
+2026-02-22 02:44:59,437 [INFO] [lorries-trucks / Lorry/Truck] p12 → 24 new | total: 853
+2026-02-22 02:46:00,233 [INFO] [three-wheelers / Three-Wheeler] p12 → 25 new | total: 877
+2026-02-22 02:46:42,701 [INFO]   ✓ 900 records
+2026-02-22 02:46:47,973 [INFO] [vans / Van] p13 → 25 new | total: 902
+2026-02-22 02:47:38,950 [INFO] [lorries-trucks / Lorry/Truck] p13 → 25 new | total: 927
+2026-02-22 02:48:33,597 [INFO] [three-wheelers / Three-Wheeler] p13 → 24 new | total: 952
+2026-02-22 02:49:16,836 [INFO] [vans / Van] p14 → 25 new | total: 976
+2026-02-22 02:50:03,114 [INFO]   ✓ 1000 records
+2026-02-22 02:50:06,893 [INFO] [lorries-trucks / Lorry/Truck] p14 → 25 new | total: 1001
+2026-02-22 02:51:01,891 [INFO] [three-wheelers / Three-Wheeler] p14 → 25 new | total: 1026
+2026-02-22 02:51:50,628 [INFO] [vans / Van] p15 → 22 new | total: 1051
+2026-02-22 02:52:32,700 [INFO] [lorries-trucks / Lorry/Truck] p15 → 19 new | total: 1073
+2026-02-22 02:53:11,094 [INFO] [three-wheelers / Three-Wheeler] p15 → 25 new | total: 1092
+2026-02-22 02:53:24,355 [INFO]   ✓ 1100 records
+2026-02-22 02:54:00,119 [INFO] [vans / Van] p16 → 24 new | total: 1117
+2026-02-22 02:54:49,399 [INFO] [lorries-trucks / Lorry/Truck] p16 → 25 new | total: 1141
+2026-02-22 02:55:39,691 [INFO] [three-wheelers / Three-Wheeler] p16 → 24 new | total: 1166
+2026-02-22 02:56:21,880 [INFO] [vans / Van] p17 → 25 new | total: 1190
+2026-02-22 02:56:40,879 [INFO]   ✓ 1200 records
+2026-02-22 02:57:12,028 [INFO] [lorries-trucks / Lorry/Truck] p17 → 25 new | total: 1215
+2026-02-22 02:58:00,126 [INFO] [three-wheelers / Three-Wheeler] p17 → 24 new | total: 1240
+2026-02-22 02:58:41,306 [INFO] [vans / Van] p18 → 25 new | total: 1264
+2026-02-22 02:59:33,728 [INFO] [lorries-trucks / Lorry/Truck] p18 → 25 new | total: 1289
+2026-02-22 02:59:53,699 [INFO]   ✓ 1300 records
+2026-02-22 03:00:22,294 [INFO] [three-wheelers / Three-Wheeler] p18 → 25 new | total: 1314
+2026-02-22 03:01:12,477 [INFO] [vans / Van] p19 → 25 new | total: 1339
+2026-02-22 03:02:00,640 [INFO] [lorries-trucks / Lorry/Truck] p19 → 25 new | total: 1364
+2026-02-22 03:02:52,852 [INFO] [three-wheelers / Three-Wheeler] p19 → 25 new | total: 1389
+2026-02-22 03:03:10,728 [INFO]   ✓ 1400 records
+2026-02-22 03:03:38,517 [INFO] [vans / Van] p20 → 24 new | total: 1414
+2026-02-22 03:04:26,425 [INFO] [lorries-trucks / Lorry/Truck] p20 → 24 new | total: 1438
+2026-02-22 03:05:11,066 [INFO] [three-wheelers / Three-Wheeler] p20 → 25 new | total: 1462
+2026-02-22 03:05:56,178 [INFO] [vans / Van] p21 → 25 new | total: 1487
+2026-02-22 03:06:20,422 [INFO]   ✓ 1500 records
+2026-02-22 03:06:45,997 [INFO] [lorries-trucks / Lorry/Truck] p21 → 25 new | total: 1512
+2026-02-22 03:07:34,402 [INFO] [three-wheelers / Three-Wheeler] p21 → 25 new | total: 1537
+2026-02-22 03:08:21,033 [INFO] [vans / Van] p22 → 25 new | total: 1562
+2026-02-22 03:09:09,940 [INFO] [lorries-trucks / Lorry/Truck] p22 → 25 new | total: 1587
+2026-02-22 03:09:33,535 [INFO]   ✓ 1600 records
+2026-02-22 03:10:01,581 [INFO] [three-wheelers / Three-Wheeler] p22 → 24 new | total: 1612
+2026-02-22 03:10:49,740 [INFO] [vans / Van] p23 → 25 new | total: 1636
+2026-02-22 03:11:41,305 [INFO] [lorries-trucks / Lorry/Truck] p23 → 25 new | total: 1661
+2026-02-22 03:12:38,409 [INFO] [three-wheelers / Three-Wheeler] p23 → 25 new | total: 1686
+2026-02-22 03:13:06,023 [INFO]   ✓ 1700 records
+2026-02-22 03:13:32,647 [INFO] [vans / Van] p24 → 25 new | total: 1711
+2026-02-22 03:14:22,984 [INFO] [lorries-trucks / Lorry/Truck] p24 → 25 new | total: 1736
+2026-02-22 03:15:15,945 [INFO] [three-wheelers / Three-Wheeler] p24 → 25 new | total: 1761
+2026-02-22 03:16:02,382 [INFO] [vans / Van] p25 → 25 new | total: 1786
+2026-02-22 03:16:30,448 [INFO]   ✓ 1800 records
+2026-02-22 03:16:53,944 [INFO] [lorries-trucks / Lorry/Truck] p25 → 24 new | total: 1811
+2026-02-22 03:17:43,023 [INFO] [three-wheelers / Three-Wheeler] p25 → 25 new | total: 1835
+2026-02-22 03:18:29,400 [INFO] [vans / Van] p26 → 25 new | total: 1860
+2026-02-22 03:19:19,346 [INFO] [lorries-trucks / Lorry/Truck] p26 → 25 new | total: 1885
+2026-02-22 03:19:50,436 [INFO]   ✓ 1900 records
+2026-02-22 03:20:10,367 [INFO] [three-wheelers / Three-Wheeler] p26 → 24 new | total: 1910
+2026-02-22 03:20:55,407 [INFO] [vans / Van] p27 → 24 new | total: 1934
+2026-02-22 03:21:41,792 [INFO] [lorries-trucks / Lorry/Truck] p27 → 25 new | total: 1957
+2026-02-22 03:22:37,131 [INFO] [three-wheelers / Three-Wheeler] p27 → 25 new | total: 1982
+2026-02-22 03:23:11,923 [INFO]   ✓ 2000 records
+2026-02-22 03:23:13,717 [INFO] ============================================================
+2026-02-22 03:23:13,717 [INFO] SAVED 1981 records → vehicle_dataset_New\vehicles_v3_20260222_032313.csv
+2026-02-22 03:23:13,717 [INFO] Vehicle type breakdown:
+2026-02-22 03:23:13,723 [INFO] 
+vehicle_type
+Three-Wheeler    665
+Van              663
+Lorry/Truck      653
+2026-02-22 03:23:13,723 [INFO] 
+Feature coverage:
+2026-02-22 03:23:13,724 [INFO]   brand          : 1981/1981 (100%)
+2026-02-22 03:23:13,725 [INFO]   year           : 1981/1981 (100%)
+2026-02-22 03:23:13,726 [INFO]   condition      : 1981/1981 (100%)
+2026-02-22 03:23:13,726 [INFO]   transmission   : 1981/1981 (100%)
+2026-02-22 03:23:13,727 [INFO]   fuel_type      : 1981/1981 (100%)
+2026-02-22 03:23:13,727 [INFO]   engine_cc      : 1316/1981 (66%)
+2026-02-22 03:23:13,728 [INFO]   mileage_km     : 1978/1981 (100%)
+2026-02-22 03:23:13,731 [INFO] Top brands: {'Bajaj': 588, 'Toyota': 374, 'Isuzu': 173, 'Suzuki': 165, 'Tata': 157, 'Nissan': 117, 'Mitsubishi': 83, 'Mahindra': 74}
+2026-02-22 03:23:13,732 [INFO] Fuel types: {'unknown': 1981}
+2026-02-22 03:23:13,734 [INFO] Conditions: {'used': 1617, 'brand new': 203, 'reconditioned': 161}
+2026-02-22 03:23:13,734 [INFO] ============================================================
