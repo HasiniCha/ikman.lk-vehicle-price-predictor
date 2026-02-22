@@ -1,6 +1,6 @@
 # Ikman.lk Vehicle Price Predictor
 
-A machine learning project that predicts vehicle prices using data scraped from [Ikman.lk](https://ikman.lk).
+A machine learning project that predicts vehicle prices.
 
 ## Overview
 
