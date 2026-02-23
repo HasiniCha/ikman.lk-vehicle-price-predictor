@@ -405,22 +405,7 @@ with tab1:
             </div>
             """, unsafe_allow_html=True)
 
-            # Price gauge bar
-            max_p = PRICE_BOUNDS[s["vt"]][1]
-            fig_g, ax_g = plt.subplots(figsize=(7, 0.45))
-            fig_g.patch.set_facecolor("#ffffff")
-            ax_g.set_facecolor("#ffffff")
-            ax_g.barh(0, max_p,              color="#e5e7eb", height=0.35)
-            ax_g.barh(0, price,              color="#1d4ed8", height=0.35)
-            ax_g.barh(0, high - low, left=low, color="#93c5fd", height=0.2, alpha=0.8)
-            ax_g.set_xlim(0, max_p)
-            ax_g.set_yticks([]);  ax_g.set_xticks([])
-            ax_g.spines[:].set_visible(False)
-            plt.tight_layout(pad=0)
-            st.pyplot(fig_g, use_container_width=False)
-            plt.close()
-            st.caption(f"Rs. 0  ←  Rs. {price/1e6:.2f}M  →  Max ({s['vt']}): Rs. {max_p/1e6:.0f}M")
-
+         
         with col_side:
             st.markdown('<div class="section-label">Vehicle Summary</div>', unsafe_allow_html=True)
             rows_s = [
